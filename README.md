@@ -20,7 +20,7 @@
   <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=00FFD1&center=true&vCenter=true&width=900&height=50&lines=I+help+companies+turn+data+into+clear+decisions.;Less+reports.+More+answers.;I+find+the+pattern+behind+the+numbers.;Dashboards+your+team+will+actually+use.;From+raw+data+to+real+business+impact.;Let's+build+something+your+data+deserves." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=00FFD1&center=true&vCenter=true&width=900&height=50&lines=I+help+companies+turn+data+into+clear+decisions;Less+reports+More+answers;I+find+the+pattern+behind+the+numbers;Dashboards+your+team+will+actually+use;From+raw+data+to+real+business+impact;Let's+build+something+your+data+deserves" alt="Typing SVG" />
 </a>
 
 </div>
