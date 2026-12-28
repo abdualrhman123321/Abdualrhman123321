@@ -32,17 +32,13 @@
 
 <br/>
 
-
-
 <div align="center">
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=25&duration=3200&pause=1000&color=00FFD1&background=0D1117&center=true&vCenter=true&width=1000&height=60&letterSpacing=1px&lines=I+help+companies+turn+data+into+clear+decisions.;Less+reports.+More+answers.;I+find+the+pattern+behind+the+numbers.;Dashboards+your+team+will+actually+use.;From+raw+data+to+real+business+impact.;Let's+build+something+your+data+deserves." alt="Typing SVG" />
 </a>
 
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=20&duration=350&pause=0&color=00FFD1&background=0D1117&center=true&vCenter=true&width=1000&height=30&repeat=true&lines=%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F+%C2%B7;%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%C2%B7+%E2%97%8F" alt="Data Points" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00FFD1,100:0D1117&height=90&section=header&animation=twinkling" width="100%"/>
 
 </div>
 
