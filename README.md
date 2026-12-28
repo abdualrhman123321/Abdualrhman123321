@@ -25,15 +25,7 @@
 
 </div>
 
-<div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=25&duration=3200&pause=1000&color=00FFD1&background=0D1117&center=true&vCenter=true&width=1000&height=60&letterSpacing=1px&lines=I+help+companies+turn+data+into+clear+decisions.;Less+reports.+More+answers.;I+find+the+pattern+behind+the+numbers.;Dashboards+your+team+will+actually+use.;From+raw+data+to+real+business+impact.;Let's+build+something+your+data+deserves." alt="Typing SVG" />
-</a>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdualrhman123321&bg_color=0D1117&color=00FFD1&line=00FFD1&point=FFFFFF&area=true&hide_border=true&hide_title=true&height=220" width="100%"/>
-
-</div>
   
 
 
