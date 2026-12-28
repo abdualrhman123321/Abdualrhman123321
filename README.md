@@ -163,4 +163,4 @@ Abdulrahman Fadhl | Where Numbers Meet Decisions.
 <br>
 <be/>
 
-هاذه ريدمي بجت هب حقي طوره يكون اقوي منه واحترافي وقوي
+
