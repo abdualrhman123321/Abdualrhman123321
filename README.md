@@ -1,87 +1,166 @@
+<!-- أنيميشن ترحيبي --><div align="center">
+
+<!-- أولاً: اسمك يظهر قبل كل شي -->
+
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00FFD1,100:0D1117&height=300&section=header&text=I'm%20Abdualrahman&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Data%20Analyst%20%7C%20Where%20Numbers%20Meet%20Decisions&descAlignY=65&descAlign=50&descSize=24&stroke=00FFD1&strokeWidth=2" width="100%"/>
+  <!-- ═══════════════════════════════════════════════════════════════ -->
+  <!--                    اللافتة الجبارة — MEGA BANNER                 -->
+  <!-- ═══════════════════════════════════════════════════════════════ -->
 
-<br>
+  <!-- خلفية فينوم ضخمة مع إطار توهج -->
+<div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=800&color=00FFD1&center=true&vCenter=true&width=800&lines=I+turn+chaos+into+clarity.;I+see+a+story+in+every+table.;Data+without+understanding+is+just+numbers.;Understanding+without+data+is+just+an+opinion." alt="Typing SVG" />
-</a>
+  <!-- Venom Header -->
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00FFD1,100:0D1117&height=300&section=header&text=I'm%20Abdualrahman&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Data%20Analyst&descAlignY=65&descAlign=50&descSize=32&stroke=00FFD1&strokeWidth=2" width="100%"/>
 
-<br><br>
+  <br>
 
-<img src="https://komarev.com/ghpvc/?username=Abdualrhman123321&label=Profile%20Views&color=00FFD1&style=flat-square" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/Abdualrhman123321?label=Followers&style=flat-square&color=00FFD1&logo=github&logoColor=black" alt="Followers"/>
-<img src="https://img.shields.io/badge/Open%20To-Work-00FFD1?style=flat-square&logo=linkedin&logoColor=black" alt="Open To Work"/>
+  
+ 
+  
+
+  <!-- الشارات -->
 
 </div>
 
-<br>
+  <!-- Animated Data Analyst GIF -->
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3R3eXJ4eHh0dGJ1eWZ5eWZ5eWZ5eWZ5eWZ5eWZ5eWZ5eWZ5eWZ5eWZ5eWZ5eWZ5eWZ5eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oKIPEqDGUULpEU0aQ/giphy.gif" width="400" alt="Data Analysis Animation"/>
 
+  <br>
+
+<br/>
+
+
+
+
+
+
+
+  
+
+
+
+
+<!-- نبذة عني -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Black+Ops+One&size=30&duration=1&pause=1000&color=00FFD1&center=true&vCenter=true&width=700&height=70&lines=About+Me" alt="About Me"/>
-</div>
-
+      
 <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Black+Ops+One&size=30&duration=1&pause=1000&color=00FFD1&center=true&vCenter=true&width=700&height=150&lines=About+Me" alt="About Me"/> 
+  
+I turn chaos into clarity.
 
-### I turn chaos into clarity.
+I see a story in every table, and a decision in every number.
+My job isn't to read data — it's to make it speak.
 
-I see a **story** in every table, and a **decision** in every number.  
-My job isn't to read data — it's to make it **speak**.
-
-Between **Excel, Power BI, SQL & Python**,  
+Between Excel, Power BI, SQL & Python,
 I hunt for hidden patterns and turn them into dashboards anyone can understand.
 
-> **Data without understanding is just numbers.**  
-> **Understanding without data is just an opinion.**
+Data without understanding is just numbers.
+Understanding without data is just an opinion.
 
-**Abdulrahman Fadhl | Where Numbers Meet Decisions.**
-
+Abdulrahman Fadhl | Where Numbers Meet Decisions.
 </div>
 
-<br>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:00FFD1&height=3&section=header" width="100%"/>
 
+
+<!-- خلفية متحركة وسطية ثانية - شخص مع كمبيوتر -->
+
+<!-- خط فاصل -->
+
+
+<!-- اللغات -->
+
+
+<!-- خط فاصل -->
+
+<br/>
 <div align="center">
 
-## 🛠️ Tech Stack
+<p style="font-size:20px; font-weight:bold;">🛠️ Tech Stack</p>
 
 <table>
 <tr>
-<td align="center" width="110">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50" height="50"/><br><sub><b>Python</b></sub>
+<td align="center" width="95">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" style="background: white; border-radius: 50%; padding: 8px;"/><br><sub><b>Python</b></sub>
 </td>
-<td align="center" width="110">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50"/><br><sub><b>SQL</b></sub>
+<td align="center" width="95">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" style="background: white; border-radius: 50%; padding: 8px;"/><br><sub><b>SQL</b></sub>
 </td>
-<td align="center" width="110">
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="50" height="50"/><br><sub><b>Power BI</b></sub>
+<td align="center" width="95">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="45" height="45" style="background: white; border-radius: 50%; padding: 8px;"/><br><sub><b>Power BI</b></sub>
 </td>
-<td align="center" width="110">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="50" height="50"/><br><sub><b>Pandas</b></sub>
+<td align="center" width="95">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" height="45" style="background: white; border-radius: 50%; padding: 8px;"/><br><sub><b>Pandas</b></sub>
 </td>
-<td align="center" width="110">
-<img src="https://img.icons8.com/fluency/48/microsoft-excel-2019.png" width="50" height="50"/><br><sub><b>Excel</b></sub>
+<td align="center" width="95">
+<img src="https://img.icons8.com/fluency/48/microsoft-excel-2019.png" width="45" height="45" style="background: white; border-radius: 50%; padding: 8px;"/><br><sub><b>Excel</b></sub>
 </td>
-<td align="center" width="110">
-<img src="https://img.icons8.com/color/48/matplotlib.png" width="50" height="50"/><br><sub><b>Matplotlib</b></sub>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/matplotlib.png" width="45" height="45" style="background: white; border-radius: 50%; padding: 8px;"/><br><sub><b>Matplotlib</b></sub>
 </td>
 </tr>
 </table>
 
-<br>
+</div>
+  
 
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/Power%20BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/DAX-0D1117?style=for-the-badge&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/Power%20Query-0D1117?style=for-the-badge&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/Excel-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=00FFD1"/>
+
+  <!-- ═══════ رسم النشاط ═══════ -->
+<div align="center">
+
+  <!-- ═══════ عنوان GitHub Statistics ═══════ -->
+
+
+
+
+<div align="center">
+
+  <!-- ═══════ عنوان GitHub Statistics ═══════ -->
+  
+
+  <br><br>
+
+  <!-- ═══════ الإحصائيات + الستريك ═══════ -->
+  
+  
+  &nbsp;&nbsp;
+<img src="https://streak-stats.demolab.com?user=abdualrhman123321&theme=radical&hide_border=true&background=0D1117&ring=00FFD1&fire=00FFD1&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" height="170"/>
+
+
+
+
+  <!-- ═══════ اللغات الأكثر استخداماً ═══════ -->
+
+  
+
+  <br><br>
+
+
+  
+
+  <!-- ═══════ رسم المساهمات ═══════ -->
+
 
 </div>
 
-<br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00
+
+
+<!-- خط فاصل -->
+
+
+ 
+  
+  
+  Data is the new oil, and I'm the refinery
+  
+  2025 Abdulrahman Fadhil | Data Analyst
+</div>
+<br>
+<be/>
+
+هاذه ريدمي بجت هب حقي طوره يكون اقوي منه واحترافي وقوي
