@@ -75,13 +75,4 @@ I hunt for hidden patterns and turn them into dashboards anyone can understand.
 <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FFD1"/>
 <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00FFD1"/>
 <img src="https://img.shields.io/badge/Power%20BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/DAX-0D1117?style=for-the-badge&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/Power%20Query-0D1117?style=for-the-badge&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/Excel-0D1117?style=for-the-badge&logo=microsoftexcel&logoColor=00FFD1"/>
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=00FFD1"/>
-
-</div>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00
+<img src="https://img.shields.io/badge/DAX-0D1117?style=for
